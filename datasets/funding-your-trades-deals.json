@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13422,
+    "title": "50% Off, Pay 2 Get 5",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "Funding Your Trades Accounts"
+    ],
+    "date_published": "2026-11-21",
+    "date_exp": "2026-11-28",
+    "event": "Black Friday",
+    "last_verified": "2026-11-21",
+    "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/",
+    "prop_firm": "Funding Your Trades",
+    "prop_firm_slug": "funding-your-trades",
+    "standing_code": "PFD",
+    "standing_discount": "2%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/"
+  },
+  {
     "deal_id": 13243,
     "title": "35% Off Plus BOGO Instantly",
     "offer_type": "coupon",
