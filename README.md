@@ -23,7 +23,7 @@ As of December 2026, the verified Funding Your Trades discount code is PFD — 2
 ## Latest Funding Your Trades deal: Cyber Monday: 55% Off Everything, 3 For One Price
 
 - Published: 2026-11-30
-- Offer ends: 2026-12-01
+- Offer ends: 2026-12-01 (ended)
 - Offer: 55% off
 - Event: Cyber Monday
 - Scope: Everything - Buy 1 Get 3, 3 Accounts For One Price
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funding Your Trades deal?**
 
-**Cyber Monday: 55% Off Everything, 3 For One Price** — published 2026-11-30. Offer ends: 2026-12-01. The offer is 55% off.
+**Cyber Monday: 55% Off Everything, 3 For One Price** — published 2026-11-30. Offer ends: 2026-12-01 (ended). The offer is 55% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **45**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-30 | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
+| 2026-11-30 | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
 | 2026-11-21 | Funding Your Trades: 50% Off, Pay 2 Get 5 | 50% off | 2026-11-28 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/) |
 | 2026-11-16 | Funding Your Trades: 35% Off Plus BOGO Instantly | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/) |
 | 2026-11-05 | Funding Your Trades: Diwali 45% Off + Buy 1 Get 3 Accounts | 45% off | 2026-11-12 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-diwali-45-off-buy-1-get-3/) |
