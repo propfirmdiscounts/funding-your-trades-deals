@@ -56,7 +56,7 @@ Total deals tracked: **45**
 |---|---|---|---|---|---|
 | 2026-11-30 | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
 | 2026-11-21 | Funding Your Trades: 50% Off, Pay 2 Get 5 | 50% off | 2026-11-28 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/) |
-| 2026-11-16 | Funding Your Trades: 35% Off Plus BOGO Instantly | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/) |
+| 2026-11-16 | Funding Your Trades: 35% Off Plus BOGO Instantly | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/) |
 | 2026-11-05 | Funding Your Trades: Diwali 45% Off + Buy 1 Get 3 Accounts | 45% off | 2026-11-12 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-diwali-45-off-buy-1-get-3/) |
 | 2026-10-22 | Funding Your Trades: 45% Off Halloween Challenges With BOGO Instantly | 45% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-45-off-halloween-bogo/) |
 | 2026-10-13 | Funding Your Trades: 40% Off Evaluation Challenges Plus Extra Account and Wallet Cashback | 40% off | 2026-10-20 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-dashboard-launch-40-off-bonus/) |
