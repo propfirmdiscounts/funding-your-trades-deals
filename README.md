@@ -2,7 +2,10 @@
 
 As of December 2026, the verified Funding Your Trades discount code is PFD — 2% OFF, which can be applied on the checkout page anytime. The newest is "Pro Prime Trio At Christmas Pricing".
 
-> The Prime range defines Funding Your Trades, and this profile introduces the firm before its pricing: company information, contact details and trader reviews sit with regular challenge fees by account type and size. Prime 1-Step, 2-Step and Instant routes serve Forex/CFD traders, each showing profit target, drawdown, consistency, profit split and payout rules beside the entry fee for every account size. Current deals and discount codes are listed on the separate Funding Your Trades deals page.
+> ⚠️ Before You Judge Us by One Platform
+> At FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we’ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community.
+> We encourage every trader to take time to read our rules, explore our website, join our community, and ask questions before deciding. Recently, we’ve faced challenges with review moderation on certain platforms, meaning some genuine reviews may not appear right away. While we respect each platform’s policies, we believe no single source should define a company.
+> That’s why we invite you to explore our website, social media, Discord, trader interviews, payout reports, and educational content to form your own opinion. Most importantly, if you have doubts, you can connect directly with funded FYT traders and hear their experiences firsthand.
 >
 > — Funding Your Trades, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundingyourtrades.com)
 
@@ -10,7 +13,7 @@ As of December 2026, the verified Funding Your Trades discount code is PFD — 2
 - Discount: 2% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-14
-- Trustpilot: [3.1/5 (145 reviews)](https://www.trustpilot.com/review/fundingyourtrades.com)
+- Trustpilot: [3.2/5 (150 reviews)](https://www.trustpilot.com/review/fundingyourtrades.com)
 - GitHub repository: [Funding Your Trades Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funding-your-trades-deals)
 - Activate: [Activate Funding Your Trades Discount Code](https://propfirmdiscount.com/go/fundingyourtrades)
 - Firm page: [Funding Your Trades Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funding-your-trades/)
