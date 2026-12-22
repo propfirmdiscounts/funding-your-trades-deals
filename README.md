@@ -23,7 +23,7 @@ As of December 2026, the verified Funding Your Trades discount code is PFD — 2
 ## Latest Funding Your Trades deal: Pro Prime Trio At Christmas Pricing
 
 - Published: 2026-12-14
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 50% off
 - Event: Christmas
 - Scope: $200K 2-Step Pro Prime Three-Account Bundle
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funding Your Trades deal?**
 
-**Pro Prime Trio At Christmas Pricing** — published 2026-12-14. Offer ends: Limited time. The offer is 50% off.
+**Pro Prime Trio At Christmas Pricing** — published 2026-12-14. Offer ends: Ended. The offer is 50% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **46**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-14 | Funding Your Trades: Pro Prime Trio At Christmas Pricing | 50% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/) |
+| 2026-12-14 | Funding Your Trades: Pro Prime Trio At Christmas Pricing | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/) |
 | 2026-11-30 | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
 | 2026-11-21 | Funding Your Trades: 50% Off, Pay 2 Get 5 | 50% off | 2026-11-28 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/) |
 | 2026-11-16 | Funding Your Trades: 35% Off Plus BOGO Instantly | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/) |
