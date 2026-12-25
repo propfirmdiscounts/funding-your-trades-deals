@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14236,
+    "title": "Christmas Flash, 60% Off Plus 3 Accounts",
+    "offer_type": "coupon",
+    "discount_value": "60%",
+    "scope": [
+      "Instant, 1-Step And 2-Step Accounts From 5K To 200K"
+    ],
+    "date_published": "2026-12-25",
+    "date_exp": "2026-12-26",
+    "event": "Christmas",
+    "last_verified": "2026-12-25",
+    "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/",
+    "prop_firm": "Funding Your Trades",
+    "prop_firm_slug": "funding-your-trades",
+    "standing_code": "PFD",
+    "standing_discount": "2%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/"
+  },
+  {
     "deal_id": 13843,
     "title": "Pro Prime Trio At Christmas Pricing",
     "offer_type": "coupon",
