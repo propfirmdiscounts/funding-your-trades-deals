@@ -23,7 +23,7 @@ As of December 2026, the verified Funding Your Trades discount code is PFD — 2
 ## Latest Funding Your Trades deal: Christmas Flash, 60% Off Plus 3 Accounts
 
 - Published: 2026-12-25
-- Offer ends: 2026-12-26
+- Offer ends: 2026-12-26 (ended)
 - Offer: 60% off
 - Event: Christmas
 - Scope: Instant, 1-Step And 2-Step Accounts From 5K To 200K
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funding Your Trades deal?**
 
-**Christmas Flash, 60% Off Plus 3 Accounts** — published 2026-12-25. Offer ends: 2026-12-26. The offer is 60% off.
+**Christmas Flash, 60% Off Plus 3 Accounts** — published 2026-12-25. Offer ends: 2026-12-26 (ended). The offer is 60% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **47**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-25 | Funding Your Trades: Christmas Flash, 60% Off Plus 3 Accounts | 60% off | 2026-12-26 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/) |
+| 2026-12-25 | Funding Your Trades: Christmas Flash, 60% Off Plus 3 Accounts | 60% off | 2026-12-26 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/) |
 | 2026-12-14 | Funding Your Trades: Pro Prime Trio At Christmas Pricing | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/) |
 | 2026-11-30 | Funding Your Trades: Cyber Monday: 55% Off Everything, 3 For One Price | 55% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-cyber-monday-55-off-everything/) |
 | 2026-11-21 | Funding Your Trades: 50% Off, Pay 2 Get 5 | 50% off | 2026-11-28 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-50-off-pay-2-get-5/) |
