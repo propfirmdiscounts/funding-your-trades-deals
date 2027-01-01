@@ -1,6 +1,6 @@
 # Funding Your Trades Discount Code, Deals History & Dataset
 
-As of January 2027, the verified Funding Your Trades discount code is PFD — 2% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Flash, 60% Off Plus 3 Accounts".
+As of January 2027, the verified Funding Your Trades discount code is PFD — 2% OFF, which can be applied on the checkout page anytime. The newest is "New Year 2027 Challenge: 60% Off, Buy 1 Get 3".
 
 > ⚠️ Before You Judge Us by One Platform
 > At FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we’ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community.
@@ -12,7 +12,7 @@ As of January 2027, the verified Funding Your Trades discount code is PFD — 2%
 - Code: PFD
 - Discount: 2% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-25
+- Last deal published: 2027-01-01
 - Trustpilot: [3.3/5 (152 reviews)](https://www.trustpilot.com/review/fundingyourtrades.com)
 - GitHub repository: [Funding Your Trades Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funding-your-trades-deals)
 - Activate: [Activate Funding Your Trades Discount Code](https://propfirmdiscount.com/go/fundingyourtrades)
@@ -20,15 +20,15 @@ As of January 2027, the verified Funding Your Trades discount code is PFD — 2%
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Funding Your Trades API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Funding Your Trades deal: Christmas Flash, 60% Off Plus 3 Accounts
+## Latest Funding Your Trades deal: New Year 2027 Challenge: 60% Off, Buy 1 Get 3
 
-- Published: 2026-12-25
-- Offer ends: 2026-12-26 (ended)
+- Published: 2027-01-01
+- Offer ends: 2027-01-02 02:23
 - Offer: 60% off
-- Event: Christmas
-- Scope: Instant, 1-Step And 2-Step Accounts From 5K To 200K
+- Event: New Year's Eve
+- Scope: New Year 2027, Buy 1 Get 3, 24-Hour Window
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Funding Your Trades Deal Page](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/)
+- Deal page: [Funding Your Trades Deal Page](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/)
 
 ## Funding Your Trades Discount Code & Deals History FAQ
 
@@ -42,13 +42,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funding Your Trades deal?**
 
-**Christmas Flash, 60% Off Plus 3 Accounts** — published 2026-12-25. Offer ends: 2026-12-26 (ended). The offer is 60% off.
+**New Year 2027 Challenge: 60% Off, Buy 1 Get 3** — published 2027-01-01. Offer ends: 2027-01-02 02:23. The offer is 60% off.
 
 ---
 
 ## Funding Your Trades Deals History
 
-Total deals tracked: **47**
+Total deals tracked: **48**
+
+### 2027 (1 deals)
+
+| Deal Date | Title | Discount | Expires | Event | Deal Link |
+|---|---|---|---|---|---|
+| 2027-01-01 | Funding Your Trades: New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | 60% off | 2027-01-02 02:23 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) |
 
 ### 2026 (34 deals)
 

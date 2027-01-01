@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14508,
+    "title": "New Year 2027 Challenge: 60% Off, Buy 1 Get 3",
+    "offer_type": "coupon",
+    "discount_value": "60%",
+    "scope": [
+      "New Year 2027, Buy 1 Get 3, 24-Hour Window"
+    ],
+    "date_published": "2027-01-01",
+    "date_exp": "2027-01-02 02:23",
+    "event": "New Year's Eve",
+    "last_verified": "2027-01-01",
+    "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/",
+    "prop_firm": "Funding Your Trades",
+    "prop_firm_slug": "funding-your-trades",
+    "standing_code": "PFD",
+    "standing_discount": "2%",
+    "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/"
+  },
+  {
     "deal_id": 14236,
     "title": "Christmas Flash, 60% Off Plus 3 Accounts",
     "offer_type": "coupon",
