@@ -1,6 +1,6 @@
 # Funding Your Trades Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Funding Your Trades discount code is PFD — 2% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Flash, 60% Off Plus 3 Accounts".
+As of January 2027, the verified Funding Your Trades discount code is PFD — 2% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Flash, 60% Off Plus 3 Accounts".
 
 > ⚠️ Before You Judge Us by One Platform
 > At FYT, our mission is to help traders access funded capital through transparent evaluation and funding programs. Since launch, we’ve supported traders worldwide, processed rewards across multiple countries, and built a strong, growing community.
