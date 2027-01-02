@@ -23,7 +23,7 @@ As of January 2027, the verified Funding Your Trades discount code is PFD — 2%
 ## Latest Funding Your Trades deal: New Year 2027 Challenge: 60% Off, Buy 1 Get 3
 
 - Published: 2027-01-01
-- Offer ends: 2027-01-02 02:23
+- Offer ends: 2027-01-02 02:23 (ended)
 - Offer: 60% off
 - Event: New Year's Eve
 - Scope: New Year 2027, Buy 1 Get 3, 24-Hour Window
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funding Your Trades deal?**
 
-**New Year 2027 Challenge: 60% Off, Buy 1 Get 3** — published 2027-01-01. Offer ends: 2027-01-02 02:23. The offer is 60% off.
+**New Year 2027 Challenge: 60% Off, Buy 1 Get 3** — published 2027-01-01. Offer ends: 2027-01-02 02:23 (ended). The offer is 60% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **48**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2027-01-01 | Funding Your Trades: New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | 60% off | 2027-01-02 02:23 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) |
+| 2027-01-01 | Funding Your Trades: New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | 60% off | 2027-01-02 02:23 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) |
 
 ### 2026 (34 deals)
 
